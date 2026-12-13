@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+venv312/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large datasets & generated analysis CSVs
+balanced_urls.csv
+phishguard_cleaned.csv
+phishing_features.csv
+baseline_error_analysis.csv
+phishguard_rejected_rows.csv
+
+# Training checkpoints (keep phishguard_model.keras & baseline_url_model.joblib for demo apps)
+best_model.keras
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.env
